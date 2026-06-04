@@ -1,7 +1,6 @@
 Options -Indexes
 
 RewriteEngine On
-RewriteBase /AntiqueWeb/
 
 # Ne pas réécrire les fichiers et dossiers existants (CSS, images, etc.)
 RewriteCond %{REQUEST_FILENAME} !-f

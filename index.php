@@ -16,8 +16,9 @@
 
 session_start();
 
-// ── Base de l'application (à adapter si le dossier change) ──
-define('BASE', '/AntiqueWeb');
+// ── Base de l'application (détectée automatiquement selon le dossier de déploiement) ──
+$base = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/');
+define('BASE', $base);
 
 // ── Chargement ──
 require_once __DIR__ . '/config/database.php';

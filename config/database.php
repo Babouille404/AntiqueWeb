@@ -5,10 +5,10 @@
  */
 
 // Identifiants de connexion — à adapter selon l'environnement
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'antique_db');
-define('DB_USER', 'root');         // Modifier en production
-define('DB_PASS', '');             // Modifier en production
+define('DB_HOST', 'mysql-antiqueweb.alwaysdata.net');
+define('DB_NAME', 'antiqueweb_db');
+define('DB_USER', 'antiqueweb_jury');         // Modifier en production
+define('DB_PASS', 'jesuislejury123');             // Modifier en production
 define('DB_CHARSET', 'utf8mb4');
 
 /**
